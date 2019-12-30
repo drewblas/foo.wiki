@@ -1,1 +1,1 @@
-Link from Page1 to Page2
+Link from Page1 to [Page 2](Page-2)
